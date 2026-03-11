@@ -726,3 +726,4 @@ rm backend/findvisor.db
 *Findvisor is not a licensed financial advisor. All AI-generated content is educational guidance, not certified financial advice.*
 
 </div>
+"# FinDvisor" 
